@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme {
+  --color-midnight: #111111; --color-ivory: #F6F1E9; --color-powder: #A8C5D9;
+  --color-sage: #B9C7A0; --color-blush: #DDB3C5; --color-lavender: #B9A8D0; --color-gold: #B59A5B;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-dm), system-ui, sans-serif;
+  --font-signature: var(--font-dancing), cursive;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body { background: var(--color-ivory); color: var(--color-midnight); font-family: var(--font-sans); line-height: 1.7; -webkit-font-smoothing: antialiased }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } * { transition-duration: .01ms !important } }
