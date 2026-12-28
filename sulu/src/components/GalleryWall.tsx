@@ -133,7 +133,7 @@ export default function GalleryWall() {
               </p>
             )}
           </div>
-          <div className="flex flex-col justify-between gap-6 md:col-span-5">
+          <div className="flex min-w-0 flex-col justify-between gap-6 md:col-span-5">
             <div>
               <p className="text-[11px] uppercase tracking-[0.18em] text-midnight/55">Featured Work</p>
               <h3 className="mt-2 font-display text-3xl font-light italic md:text-4xl">{featured.title}</h3>
