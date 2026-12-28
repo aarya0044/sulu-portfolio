@@ -8,10 +8,10 @@ export default function Signature({ tone = "light", className = "" }: { tone?: "
   if (!exists) {
     return (
       <span
-        className={`inline-flex items-baseline gap-3 whitespace-nowrap leading-none ${tone === "light" ? "text-ivory" : "text-midnight"} ${className}`}
+        className={`inline-flex items-baseline gap-2 whitespace-nowrap leading-none sm:gap-3 ${tone === "light" ? "text-ivory" : "text-midnight"} ${className}`}
       >
-        <span className="font-sans text-xs uppercase tracking-[0.22em] opacity-80">Artist</span>
-        <span className="font-[family-name:var(--font-signature)] text-2xl leading-none tracking-wide md:text-3xl">
+        <span className="font-sans text-[10px] uppercase tracking-[0.2em] opacity-80 sm:text-xs sm:tracking-[0.22em]">Artist</span>
+        <span className="font-[family-name:var(--font-signature)] text-lg leading-none tracking-wide sm:text-2xl md:text-3xl">
           Sulakshana Dharmadhikari
         </span>
       </span>
