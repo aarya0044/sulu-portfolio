@@ -27,7 +27,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[calc(100vh-4rem)] scroll-mt-16 flex-col justify-between overflow-hidden bg-[#121212] text-ivory"
+      className="relative flex aspect-[4/3] w-full scroll-mt-16 flex-col justify-between overflow-hidden bg-[#121212] text-ivory md:aspect-auto md:min-h-[calc(100vh-4rem)]"
     >
       {/* Full-stage Artwork Slideshow with Seamless Crossfade */}
       <div className="absolute inset-0">
