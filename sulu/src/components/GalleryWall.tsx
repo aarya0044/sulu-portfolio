@@ -75,10 +75,15 @@ export default function GalleryWall() {
               </div>
             </div>
 
-            <button
+            <div
               onClick={() => setOpen(featuredIdx)}
-              className={`group relative flex aspect-square w-full items-center justify-center overflow-hidden sm:aspect-[4/3] ${
-                inRoom ? "bg-[#E5DDD0]" : "bg-midnight/[0.03] p-4"
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" || e.key === " ") setOpen(featuredIdx);
+              }}
+              className={`group relative aspect-square w-full cursor-pointer overflow-hidden sm:aspect-[4/3] ${
+                inRoom ? "bg-[#E5DDD0]" : "flex items-center justify-center bg-midnight/[0.03] p-4"
               }`}
               aria-label={`View ${featured.title} fullscreen`}
             >
@@ -86,9 +91,10 @@ export default function GalleryWall() {
                 <Image
                   src="/interior-room.jpg"
                   alt=""
-                  fill
-                  sizes="(min-width:768px) 50vw, 90vw"
-                  className="object-cover object-center"
+                  width={1024}
+                  height={1024}
+                  sizes="(min-width:768px) 50vw, 100vw"
+                  className="absolute inset-0 h-full w-full object-cover object-center"
                 />
               )}
 
@@ -120,7 +126,7 @@ export default function GalleryWall() {
               <span className="absolute bottom-3 right-3 z-20 flex items-center gap-1.5 rounded-full bg-midnight/75 px-3 py-1.5 text-[11px] uppercase tracking-[0.14em] text-ivory opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                 <Maximize2 size={12} /> View
               </span>
-            </button>
+            </div>
             {inRoom && (
               <p className="mt-2 text-[11px] text-midnight/55">
                 * Room preview is for visual reference only; actual painting dimensions may appear larger or smaller in person.
