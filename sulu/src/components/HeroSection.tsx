@@ -49,7 +49,7 @@ export default function HeroSection() {
               fill
               priority
               sizes="100vw"
-              className="object-cover object-center"
+              className="object-contain object-center md:object-cover"
             />
             <div
               aria-hidden="true"
