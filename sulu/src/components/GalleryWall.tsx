@@ -53,8 +53,8 @@ export default function GalleryWall() {
         </div>
 
         {/* Prominent Featured Painting + In-Room Interior Preview */}
-        <div className="mt-12 grid items-center gap-8 rounded-sm border border-midnight/10 bg-ivory/65 p-5 shadow-sm backdrop-blur-md md:grid-cols-12 md:p-8">
-          <div className="md:col-span-7">
+        <div className="mt-12 grid items-center gap-8 rounded-sm border border-midnight/10 bg-ivory/65 p-4 shadow-sm backdrop-blur-md sm:p-5 md:grid-cols-12 md:p-8">
+          <div className="min-w-0 md:col-span-7">
             <div className="mb-3 flex items-center justify-between">
               <span className="text-[11px] uppercase tracking-[0.18em] text-midnight/55">
                 {inRoom ? "Interior Preview" : "Canvas View"}
@@ -77,7 +77,7 @@ export default function GalleryWall() {
 
             <button
               onClick={() => setOpen(featuredIdx)}
-              className={`group relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden ${
+              className={`group relative flex aspect-square w-full items-center justify-center overflow-hidden sm:aspect-[4/3] ${
                 inRoom ? "bg-[#E5DDD0]" : "bg-midnight/[0.03] p-4"
               }`}
               aria-label={`View ${featured.title} fullscreen`}

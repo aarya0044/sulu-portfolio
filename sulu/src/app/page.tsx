@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
-import BotanicalAmbient from "@/components/BotanicalAmbient";
 import ContactForm from "@/components/ContactForm";
 import GalleryWall from "@/components/GalleryWall";
 import HeroSection from "@/components/HeroSection";
@@ -25,7 +24,6 @@ export default function Home() {
   return (
     <div className="relative overflow-x-clip">
       <ScrollProgress />
-      <BotanicalAmbient />
 
       {/* 1. Full-Stage Museum Hero */}
       <HeroSection />
